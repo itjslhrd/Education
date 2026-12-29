@@ -23,7 +23,7 @@ $(function(){
 	$("#emailshow").hide(); // 숨기기
 
 	//라디오 버튼 선택시
-	$("input[name='mode']").change(function() {
+	$("input[name='gubun']").change(function() {
         if ($("#mode1").is(":checked")) {
             $("#phone").show();
             $("#emailshow").hide();
